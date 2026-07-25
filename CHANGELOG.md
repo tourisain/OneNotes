@@ -1,5 +1,47 @@
 # Changelog
 
+## v1.0.320 (build 320 - 2026-07-24)
+
+### 涓枃鏇存柊璇存槑
+
+**形状工具、橡皮功能、调色盘与手写笔面板优化**
+
+- 优化几何形状识别：矩形、椭圆、三角形、箭头识别更准确，降低误判率。
+- 修复橡皮擦三种模式：笔迹擦除、像素擦除、区域擦除均可正常使用。
+- 画笔颜色和纸张颜色增加 HSV 调色盘，支持色相、饱和度、亮度精细调节。
+- 简化手写笔面板：合并压力曲线与稳定器预设，减少按钮数量，新增曲线编辑器。
+- 修复区域擦除使用正确擦除区域（而非路径擦除）。
+
+### English Release Notes
+
+**Shape tools, eraser, color palette & stylus panel improvements**
+
+- Improved geometry shape recognition: rectangle, ellipse, triangle, arrow detection more accurate.
+- Fixed all three eraser modes: stroke, pixel, and area eraser work correctly.
+- Added HSV color picker for brush and paper colors with hue, saturation, brightness controls.
+- Simplified stylus panel: merged pressure curve and stabilizer presets, added curve editor.
+- Fixed area eraser to use proper area-based erasing instead of path erasing.
+
+## v1.0.319 (build 319 - 2026-07-24)
+
+### 涓枃鏇存柊璇存槑
+
+**笔迹显示、文本框编辑与菜单性能优化**
+
+- 首页完整显示笔记中的笔迹，预览笔触上限提升至 500 条。
+- 多页查看功能不覆盖状态栏，避免右上角文本折叠。
+- 提取页面菜单为独立 Composable，修复菜单点击卡顿和滞后感。
+- 支持文本框的文本编辑功能：选中文本框后可编辑文本内容。
+
+### English Release Notes
+
+**Handwriting display, text box editing & menu performance**
+
+- Full handwriting preview on home screen, preview stroke limit increased to 500.
+- Multi-page view no longer overlaps status bar, preventing text clipping.
+- Extracted page menus as independent Composable to fix menu click lag.
+- Text box editing: tap a text box to edit its content.
+
 ## v1.0.318 (build 318 - 2026-07-16)
 
 ### 涓枃鏇存柊璇存槑
