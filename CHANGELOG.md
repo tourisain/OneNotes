@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.0.321 (build 321 - 2026-07-25)
+
+### 涓枃鏇存柊璇存槑
+
+**版本更新**
+
+- 常规版本更新。
+
+### English Release Notes
+
+**Version update**
+
+- Routine version update.
+
 ## v1.0.320 (build 320 - 2026-07-24)
 
 ### 涓枃鏇存柊璇存槑
