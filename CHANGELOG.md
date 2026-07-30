@@ -1,5 +1,41 @@
 # Changelog
 
+## v1.0.323 (build 323 - 2026-07-29)
+
+### 涓枃鏇存柊璇存槑
+
+**手写笔防误触优化**
+
+- 新增防误触等级设置（低/中/高），可在手写笔设置面板中调整。
+- 增加手写笔悬停检测，提前启动防误触窗口，避免手掌先接触屏幕时误触。
+- 增加触摸面积检测和系统级手掌类型识别，更精准过滤手掌误触。
+
+### English Release Notes
+
+**Stylus palm rejection improvements**
+
+- Added palm rejection level settings (Low/Medium/High) in the stylus settings panel.
+- Added stylus hover detection to start the palm rejection window earlier, preventing accidental touches when the palm touches the screen first.
+- Added touch size detection and system-level palm type recognition for more accurate palm filtering.
+
+## v1.0.322 (build 322 - 2026-07-25)
+
+### 涓枃鏇存柊璇存槑
+
+**检测更新功能**
+
+- 首页菜单新增“检测更新”按钮，点击后比对官网 tourisain.cn 最新版本。
+- 通过 Google Play 安装的用户会提示前往 Google Play 更新。
+- 通过网站直接安装的用户可直接下载最新版本进行更新。
+
+### English Release Notes
+
+**Check for updates**
+
+- Added "Check for updates" button in home menu to compare with the latest version from tourisain.cn.
+- Users who installed via Google Play will be directed to Google Play for updates.
+- Users who installed directly from the website can download the latest version directly.
+
 ## v1.0.321 (build 321 - 2026-07-25)
 
 ### 涓枃鏇存柊璇存槑
