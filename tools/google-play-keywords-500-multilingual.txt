@@ -1,0 +1,504 @@
+OneNotes Google Play ASO multilingual keyword list
+Generated for supported app languages: zh-CN, en-US, fr-FR, de-DE, es-ES, hi-IN, ar, pt-BR, ja-JP
+Format: one keyword phrase per numbered line.
+
+001 [zh-CN] 手写笔记
+002 [zh-CN] 手写记事本
+003 [zh-CN] 电子笔记
+004 [zh-CN] 平板笔记
+005 [zh-CN] 触控笔笔记
+006 [zh-CN] 手写日记
+007 [zh-CN] 无限画布
+008 [zh-CN] 多页笔记
+009 [zh-CN] 学习笔记
+010 [zh-CN] 课堂笔记
+011 [zh-CN] 会议记录
+012 [zh-CN] 草稿纸
+013 [zh-CN] 数学草稿
+014 [zh-CN] 康奈尔笔记
+015 [zh-CN] 手账笔记
+016 [zh-CN] 阅读摘录
+017 [zh-CN] 灵感草稿
+018 [zh-CN] 快速草稿
+019 [zh-CN] 桌面小组件
+020 [zh-CN] 低延迟书写
+021 [zh-CN] 压感书写
+022 [zh-CN] 笔迹平滑
+023 [zh-CN] 防误触手写
+024 [zh-CN] 套索工具
+025 [zh-CN] 纸张模板
+026 [zh-CN] 自定义纸张
+027 [zh-CN] 笔刷工具
+028 [zh-CN] 荧光笔
+029 [zh-CN] 橡皮擦
+030 [zh-CN] 文本框笔记
+031 [zh-CN] 贴纸笔记
+032 [zh-CN] 图片标注
+033 [zh-CN] PDF导入
+034 [zh-CN] 文档导入
+035 [zh-CN] 笔记导出
+036 [zh-CN] 打印笔记
+037 [zh-CN] 分享笔记
+038 [zh-CN] 分享图模板
+039 [zh-CN] 小红书笔记风格
+040 [zh-CN] 学习总结卡
+041 [zh-CN] 知识卡片
+042 [zh-CN] 会议纪要卡
+043 [zh-CN] 本地加密
+044 [zh-CN] 私密笔记
+045 [zh-CN] 密码保护
+046 [zh-CN] 备份恢复
+047 [zh-CN] WebDAV同步
+048 [zh-CN] 离线笔记
+049 [zh-CN] 文件夹分组
+050 [zh-CN] 标签整理
+051 [zh-CN] 收藏笔记
+052 [zh-CN] 最近打开
+053 [zh-CN] 平板横屏
+054 [zh-CN] 触控笔压感
+055 [zh-CN] 笔尖预测
+056 [zh-CN] 书写诊断
+057 [en-US] handwritten notes
+058 [en-US] handwriting notebook
+059 [en-US] digital notes
+060 [en-US] tablet notes
+061 [en-US] stylus notes
+062 [en-US] pen notebook
+063 [en-US] infinite canvas
+064 [en-US] multipage notebook
+065 [en-US] study notes
+066 [en-US] class notes
+067 [en-US] meeting notes
+068 [en-US] quick draft
+069 [en-US] math paper
+070 [en-US] Cornell notes
+071 [en-US] planner notebook
+072 [en-US] reading notes
+073 [en-US] idea sketchbook
+074 [en-US] daily journal
+075 [en-US] home screen widget
+076 [en-US] low latency writing
+077 [en-US] pressure sensitive pen
+078 [en-US] smooth ink
+079 [en-US] palm rejection
+080 [en-US] lasso tool
+081 [en-US] paper templates
+082 [en-US] custom paper
+083 [en-US] brush tools
+084 [en-US] highlighter notes
+085 [en-US] smart eraser
+086 [en-US] text box notes
+087 [en-US] sticker notes
+088 [en-US] image annotation
+089 [en-US] PDF import
+090 [en-US] document import
+091 [en-US] note export
+092 [en-US] printable notes
+093 [en-US] share notes
+094 [en-US] share card templates
+095 [en-US] study summary card
+096 [en-US] knowledge card
+097 [en-US] meeting summary card
+098 [en-US] encrypted notes
+099 [en-US] private notebook
+100 [en-US] password protected notes
+101 [en-US] backup and restore
+102 [en-US] WebDAV sync
+103 [en-US] offline notebook
+104 [en-US] folders and groups
+105 [en-US] note tags
+106 [en-US] favorite notes
+107 [en-US] recent notes
+108 [en-US] landscape tablet notes
+109 [en-US] stylus pressure curve
+110 [en-US] pen tip prediction
+111 [en-US] writing diagnostics
+112 [en-US] OneNotes handwriting
+113 [fr-FR] notes manuscrites
+114 [fr-FR] carnet manuscrit
+115 [fr-FR] notes numériques
+116 [fr-FR] notes tablette
+117 [fr-FR] notes stylet
+118 [fr-FR] carnet au stylet
+119 [fr-FR] toile infinie
+120 [fr-FR] carnet multipage
+121 [fr-FR] notes de cours
+122 [fr-FR] notes d'étude
+123 [fr-FR] compte rendu réunion
+124 [fr-FR] brouillon rapide
+125 [fr-FR] papier mathématique
+126 [fr-FR] notes Cornell
+127 [fr-FR] agenda manuscrit
+128 [fr-FR] notes de lecture
+129 [fr-FR] carnet d'idées
+130 [fr-FR] journal personnel
+131 [fr-FR] widget bureau
+132 [fr-FR] écriture faible latence
+133 [fr-FR] stylet sensible pression
+134 [fr-FR] encre fluide
+135 [fr-FR] rejet de paume
+136 [fr-FR] outil lasso
+137 [fr-FR] modèles de papier
+138 [fr-FR] papier personnalisé
+139 [fr-FR] outils pinceau
+140 [fr-FR] surligneur notes
+141 [fr-FR] gomme intelligente
+142 [fr-FR] zone de texte
+143 [fr-FR] autocollants notes
+144 [fr-FR] annotation image
+145 [fr-FR] import PDF
+146 [fr-FR] import document
+147 [fr-FR] export notes
+148 [fr-FR] notes imprimables
+149 [fr-FR] partager notes
+150 [fr-FR] modèles de partage
+151 [fr-FR] carte résumé étude
+152 [fr-FR] carte connaissance
+153 [fr-FR] carte réunion
+154 [fr-FR] notes chiffrées
+155 [fr-FR] carnet privé
+156 [fr-FR] notes protégées mot de passe
+157 [fr-FR] sauvegarde restauration
+158 [fr-FR] synchronisation WebDAV
+159 [fr-FR] carnet hors ligne
+160 [fr-FR] dossiers et groupes
+161 [fr-FR] étiquettes notes
+162 [fr-FR] notes favorites
+163 [fr-FR] notes récentes
+164 [fr-FR] tablette paysage
+165 [fr-FR] courbe pression stylet
+166 [fr-FR] prédiction pointe stylet
+167 [fr-FR] diagnostic écriture
+168 [fr-FR] OneNotes manuscrit
+169 [de-DE] handschriftliche Notizen
+170 [de-DE] Handschrift Notizbuch
+171 [de-DE] digitale Notizen
+172 [de-DE] Tablet Notizen
+173 [de-DE] Stift Notizen
+174 [de-DE] Stylus Notizbuch
+175 [de-DE] unendliche Leinwand
+176 [de-DE] mehrseitiges Notizbuch
+177 [de-DE] Lernnotizen
+178 [de-DE] Unterrichtsnotizen
+179 [de-DE] Besprechungsnotizen
+180 [de-DE] schneller Entwurf
+181 [de-DE] Mathematikpapier
+182 [de-DE] Cornell Notizen
+183 [de-DE] Planer Notizbuch
+184 [de-DE] Lesenotizen
+185 [de-DE] Ideen Skizzenbuch
+186 [de-DE] Tagebuch App
+187 [de-DE] Startbildschirm Widget
+188 [de-DE] Schreiben mit niedriger Latenz
+189 [de-DE] druckempfindlicher Stift
+190 [de-DE] flüssige Tinte
+191 [de-DE] Handballenerkennung
+192 [de-DE] Lasso Werkzeug
+193 [de-DE] Papiervorlagen
+194 [de-DE] eigenes Papier
+195 [de-DE] Pinsel Werkzeuge
+196 [de-DE] Textmarker Notizen
+197 [de-DE] intelligenter Radierer
+198 [de-DE] Textfeld Notizen
+199 [de-DE] Sticker Notizen
+200 [de-DE] Bild markieren
+201 [de-DE] PDF Import
+202 [de-DE] Dokument Import
+203 [de-DE] Notizen exportieren
+204 [de-DE] Notizen drucken
+205 [de-DE] Notizen teilen
+206 [de-DE] Teilen Vorlagen
+207 [de-DE] Lernzusammenfassung Karte
+208 [de-DE] Wissenskarte
+209 [de-DE] Besprechungskarte
+210 [de-DE] verschlüsselte Notizen
+211 [de-DE] privates Notizbuch
+212 [de-DE] passwortgeschützte Notizen
+213 [de-DE] Sicherung Wiederherstellung
+214 [de-DE] WebDAV Synchronisierung
+215 [de-DE] Offline Notizbuch
+216 [de-DE] Ordner und Gruppen
+217 [de-DE] Notiz Tags
+218 [de-DE] Favoriten Notizen
+219 [de-DE] zuletzt geöffnet
+220 [de-DE] Tablet Querformat
+221 [de-DE] Stiftdruckkurve
+222 [de-DE] Stiftspitzen Vorhersage
+223 [de-DE] Schreibdiagnose
+224 [de-DE] OneNotes Handschrift
+225 [es-ES] notas manuscritas
+226 [es-ES] cuaderno manuscrito
+227 [es-ES] notas digitales
+228 [es-ES] notas para tableta
+229 [es-ES] notas con lápiz
+230 [es-ES] cuaderno con stylus
+231 [es-ES] lienzo infinito
+232 [es-ES] cuaderno multipágina
+233 [es-ES] apuntes de estudio
+234 [es-ES] apuntes de clase
+235 [es-ES] notas de reunión
+236 [es-ES] borrador rápido
+237 [es-ES] papel matemático
+238 [es-ES] notas Cornell
+239 [es-ES] agenda manuscrita
+240 [es-ES] notas de lectura
+241 [es-ES] cuaderno de ideas
+242 [es-ES] diario personal
+243 [es-ES] widget escritorio
+244 [es-ES] escritura baja latencia
+245 [es-ES] lápiz sensible a presión
+246 [es-ES] tinta suave
+247 [es-ES] rechazo de palma
+248 [es-ES] herramienta lazo
+249 [es-ES] plantillas de papel
+250 [es-ES] papel personalizado
+251 [es-ES] herramientas de pincel
+252 [es-ES] resaltador de notas
+253 [es-ES] borrador inteligente
+254 [es-ES] notas con texto
+255 [es-ES] pegatinas para notas
+256 [es-ES] anotación de imagen
+257 [es-ES] importar PDF
+258 [es-ES] importar documento
+259 [es-ES] exportar notas
+260 [es-ES] imprimir notas
+261 [es-ES] compartir notas
+262 [es-ES] plantillas para compartir
+263 [es-ES] tarjeta resumen estudio
+264 [es-ES] tarjeta de conocimiento
+265 [es-ES] tarjeta de reunión
+266 [es-ES] notas cifradas
+267 [es-ES] cuaderno privado
+268 [es-ES] notas con contraseña
+269 [es-ES] copia de seguridad
+270 [es-ES] sincronización WebDAV
+271 [es-ES] cuaderno sin conexión
+272 [es-ES] carpetas y grupos
+273 [es-ES] etiquetas de notas
+274 [es-ES] notas favoritas
+275 [es-ES] notas recientes
+276 [es-ES] tableta horizontal
+277 [es-ES] curva presión lápiz
+278 [es-ES] predicción punta lápiz
+279 [es-ES] diagnóstico escritura
+280 [es-ES] OneNotes manuscrito
+281 [hi-IN] हस्तलिखित नोट्स
+282 [hi-IN] हाथ से लिखी नोटबुक
+283 [hi-IN] डिजिटल नोट्स
+284 [hi-IN] टैबलेट नोट्स
+285 [hi-IN] स्टाइलस नोट्स
+286 [hi-IN] पेन नोटबुक
+287 [hi-IN] अनंत कैनवास
+288 [hi-IN] मल्टीपेज नोटबुक
+289 [hi-IN] अध्ययन नोट्स
+290 [hi-IN] कक्षा नोट्स
+291 [hi-IN] मीटिंग नोट्स
+292 [hi-IN] त्वरित ड्राफ्ट
+293 [hi-IN] गणित कागज
+294 [hi-IN] कॉर्नेल नोट्स
+295 [hi-IN] प्लानर नोटबुक
+296 [hi-IN] पढ़ाई नोट्स
+297 [hi-IN] विचार स्केचबुक
+298 [hi-IN] दैनिक जर्नल
+299 [hi-IN] होम स्क्रीन विजेट
+300 [hi-IN] कम विलंब लेखन
+301 [hi-IN] प्रेशर सेंसिटिव पेन
+302 [hi-IN] स्मूद इंक
+303 [hi-IN] पाम रिजेक्शन
+304 [hi-IN] लैसो टूल
+305 [hi-IN] पेपर टेम्पलेट
+306 [hi-IN] कस्टम पेपर
+307 [hi-IN] ब्रश टूल
+308 [hi-IN] हाईलाइटर नोट्स
+309 [hi-IN] स्मार्ट इरेज़र
+310 [hi-IN] टेक्स्ट बॉक्स नोट्स
+311 [hi-IN] स्टिकर नोट्स
+312 [hi-IN] इमेज एनोटेशन
+313 [hi-IN] PDF आयात
+314 [hi-IN] दस्तावेज आयात
+315 [hi-IN] नोट्स निर्यात
+316 [hi-IN] नोट्स प्रिंट
+317 [hi-IN] नोट्स शेयर
+318 [hi-IN] शेयर कार्ड टेम्पलेट
+319 [hi-IN] अध्ययन सार कार्ड
+320 [hi-IN] ज्ञान कार्ड
+321 [hi-IN] मीटिंग सार कार्ड
+322 [hi-IN] एन्क्रिप्टेड नोट्स
+323 [hi-IN] निजी नोटबुक
+324 [hi-IN] पासवर्ड सुरक्षित नोट्स
+325 [hi-IN] बैकअप और रिस्टोर
+326 [hi-IN] WebDAV सिंक
+327 [hi-IN] ऑफलाइन नोटबुक
+328 [hi-IN] फोल्डर और समूह
+329 [hi-IN] नोट टैग
+330 [hi-IN] पसंदीदा नोट्स
+331 [hi-IN] हाल के नोट्स
+332 [hi-IN] लैंडस्केप टैबलेट
+333 [hi-IN] स्टाइलस प्रेशर कर्व
+334 [hi-IN] पेन टिप प्रेडिक्शन
+335 [hi-IN] लेखन डायग्नोस्टिक्स
+336 [hi-IN] OneNotes हस्तलेखन
+337 [ar] ملاحظات مكتوبة بخط اليد
+338 [ar] دفتر ملاحظات يدوي
+339 [ar] ملاحظات رقمية
+340 [ar] ملاحظات للتابلت
+341 [ar] ملاحظات بالقلم
+342 [ar] دفتر بالقلم الذكي
+343 [ar] لوحة لا نهائية
+344 [ar] دفتر متعدد الصفحات
+345 [ar] ملاحظات الدراسة
+346 [ar] ملاحظات الصف
+347 [ar] ملاحظات الاجتماع
+348 [ar] مسودة سريعة
+349 [ar] ورق رياضيات
+350 [ar] ملاحظات كورنيل
+351 [ar] دفتر التخطيط
+352 [ar] ملاحظات القراءة
+353 [ar] دفتر الأفكار
+354 [ar] يوميات رقمية
+355 [ar] أداة سطح المكتب
+356 [ar] كتابة بزمن تأخير منخفض
+357 [ar] قلم حساس للضغط
+358 [ar] حبر سلس
+359 [ar] رفض راحة اليد
+360 [ar] أداة التحديد الحر
+361 [ar] قوالب الورق
+362 [ar] ورق مخصص
+363 [ar] أدوات الفرشاة
+364 [ar] تمييز الملاحظات
+365 [ar] ممحاة ذكية
+366 [ar] ملاحظات مربع نص
+367 [ar] ملصقات للملاحظات
+368 [ar] التعليق على الصور
+369 [ar] استيراد PDF
+370 [ar] استيراد مستند
+371 [ar] تصدير الملاحظات
+372 [ar] طباعة الملاحظات
+373 [ar] مشاركة الملاحظات
+374 [ar] قوالب بطاقات المشاركة
+375 [ar] بطاقة ملخص الدراسة
+376 [ar] بطاقة معرفة
+377 [ar] بطاقة ملخص اجتماع
+378 [ar] ملاحظات مشفرة
+379 [ar] دفتر خاص
+380 [ar] ملاحظات محمية بكلمة مرور
+381 [ar] نسخ احتياطي واستعادة
+382 [ar] مزامنة WebDAV
+383 [ar] دفتر دون اتصال
+384 [ar] مجلدات ومجموعات
+385 [ar] وسوم الملاحظات
+386 [ar] ملاحظات مفضلة
+387 [ar] ملاحظات حديثة
+388 [ar] تابلت أفقي
+389 [ar] منحنى ضغط القلم
+390 [ar] توقع رأس القلم
+391 [ar] تشخيص الكتابة
+392 [ar] OneNotes للكتابة اليدوية
+393 [pt-BR] notas manuscritas
+394 [pt-BR] caderno manuscrito
+395 [pt-BR] notas digitais
+396 [pt-BR] notas para tablet
+397 [pt-BR] notas com caneta
+398 [pt-BR] caderno com stylus
+399 [pt-BR] tela infinita
+400 [pt-BR] caderno multipágina
+401 [pt-BR] notas de estudo
+402 [pt-BR] anotações de aula
+403 [pt-BR] notas de reunião
+404 [pt-BR] rascunho rápido
+405 [pt-BR] papel de matemática
+406 [pt-BR] notas Cornell
+407 [pt-BR] planejador manuscrito
+408 [pt-BR] notas de leitura
+409 [pt-BR] caderno de ideias
+410 [pt-BR] diário digital
+411 [pt-BR] widget de tela inicial
+412 [pt-BR] escrita baixa latência
+413 [pt-BR] caneta sensível à pressão
+414 [pt-BR] tinta suave
+415 [pt-BR] rejeição de palma
+416 [pt-BR] ferramenta laço
+417 [pt-BR] modelos de papel
+418 [pt-BR] papel personalizado
+419 [pt-BR] ferramentas de pincel
+420 [pt-BR] marca texto para notas
+421 [pt-BR] borracha inteligente
+422 [pt-BR] notas com caixa de texto
+423 [pt-BR] adesivos para notas
+424 [pt-BR] anotação em imagem
+425 [pt-BR] importar PDF
+426 [pt-BR] importar documento
+427 [pt-BR] exportar notas
+428 [pt-BR] imprimir notas
+429 [pt-BR] compartilhar notas
+430 [pt-BR] modelos de compartilhamento
+431 [pt-BR] cartão resumo estudo
+432 [pt-BR] cartão de conhecimento
+433 [pt-BR] cartão de reunião
+434 [pt-BR] notas criptografadas
+435 [pt-BR] caderno privado
+436 [pt-BR] notas com senha
+437 [pt-BR] backup e restauração
+438 [pt-BR] sincronização WebDAV
+439 [pt-BR] caderno offline
+440 [pt-BR] pastas e grupos
+441 [pt-BR] etiquetas de notas
+442 [pt-BR] notas favoritas
+443 [pt-BR] notas recentes
+444 [pt-BR] tablet horizontal
+445 [pt-BR] curva de pressão da caneta
+446 [pt-BR] previsão da ponta da caneta
+447 [pt-BR] diagnóstico de escrita
+448 [pt-BR] OneNotes manuscrito
+449 [ja-JP] 手書きメモ
+450 [ja-JP] 手書きノート
+451 [ja-JP] デジタルノート
+452 [ja-JP] タブレットノート
+453 [ja-JP] スタイラスノート
+454 [ja-JP] ペンノート
+455 [ja-JP] 無限キャンバス
+456 [ja-JP] 複数ページノート
+457 [ja-JP] 学習ノート
+458 [ja-JP] 授業ノート
+459 [ja-JP] 会議メモ
+460 [ja-JP] クイック下書き
+461 [ja-JP] 数学用紙
+462 [ja-JP] コーネルノート
+463 [ja-JP] 手帳ノート
+464 [ja-JP] 読書メモ
+465 [ja-JP] アイデアノート
+466 [ja-JP] 日記ノート
+467 [ja-JP] ホーム画面ウィジェット
+468 [ja-JP] 低遅延書き込み
+469 [ja-JP] 筆圧対応ペン
+470 [ja-JP] なめらかなインク
+471 [ja-JP] パームリジェクション
+472 [ja-JP] なげなわツール
+473 [ja-JP] 用紙テンプレート
+474 [ja-JP] カスタム用紙
+475 [ja-JP] ブラシツール
+476 [ja-JP] 蛍光ペンノート
+477 [ja-JP] スマート消しゴム
+478 [ja-JP] テキストボックスメモ
+479 [ja-JP] ステッカーノート
+480 [ja-JP] 画像注釈
+481 [ja-JP] PDFインポート
+482 [ja-JP] 文書インポート
+483 [ja-JP] ノート書き出し
+484 [ja-JP] ノート印刷
+485 [ja-JP] ノート共有
+486 [ja-JP] 共有カードテンプレート
+487 [ja-JP] 学習まとめカード
+488 [ja-JP] ナレッジカード
+489 [ja-JP] 会議まとめカード
+490 [ja-JP] 暗号化ノート
+491 [ja-JP] プライベートノート
+492 [ja-JP] パスワード保護ノート
+493 [ja-JP] バックアップ復元
+494 [ja-JP] WebDAV同期
+495 [ja-JP] オフラインノート
+496 [ja-JP] フォルダーとグループ
+497 [ja-JP] ノートタグ
+498 [ja-JP] お気に入りノート
+499 [ja-JP] 最近のノート
+500 [ja-JP] 書き心地診断

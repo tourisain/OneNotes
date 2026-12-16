@@ -1,0 +1,19 @@
+# Build outputs
+build/
+app/build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+
+# Local machine config & signing secrets
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+tools/onenotes
+
+# Release binaries are published as GitHub Release assets
+tools/*.apk
+tools/*.aab
