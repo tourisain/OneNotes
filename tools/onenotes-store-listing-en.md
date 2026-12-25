@@ -41,4 +41,4 @@ Productivity / Note-taking
 
 ## License
 
-CC BY-NC-SA 4.0 — free for noncommercial use; commercial use requires written permission.
+PolyForm Noncommercial License 1.0.0 — free for noncommercial use; commercial use requires written permission.
