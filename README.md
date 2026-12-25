@@ -8,7 +8,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Android-green.svg)](https://www.android.com)
 [![Language](https://img.shields.io/badge/Language-Kotlin-orange.svg)](https://kotlinlang.org)
 [![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-blue.svg)](https://developer.android.com/jetpack/compose)
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](LICENSE)
 
 </div>
 
@@ -222,20 +222,17 @@ For detailed version history, please see [tools/CHANGELOG.md](tools/CHANGELOG.md
 
 ## 开源说明 / License
 
-本项目采用 **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](LICENSE)（CC BY-NC-SA 4.0，署名-非商业性使用-相同方式共享 4.0 国际）** 许可协议：
+本项目采用 **[PolyForm Noncommercial License 1.0.0](LICENSE)** 许可协议：
 
-- **署名（BY）** — 转载、修改、二次创作须注明原作者与来源（OneNotes / tourisain）。
-- **非商业性使用（NC）** — 仅限学习、研究、个人使用等非商业用途；任何商业用途（销售、商业产品集成、商业服务等）必须事先取得作者的书面授权：tourisain@163.com。
-- **相同方式共享（SA）** — 基于本项目修改或创作的衍生作品，须以相同协议发布。
+- **允许** — 为任何非商业目的学习、使用、修改源代码、创作衍生作品并再发布（再发布须附带本许可证与版权声明）。
+- **禁止** — 任何商业用途（销售、商业产品集成、商业服务等）；商业使用必须事先取得作者的书面授权：tourisain@163.com。
 
 完整条款见 [LICENSE](LICENSE)。
 
-This project is licensed under the **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](LICENSE)** license (CC BY-NC-SA 4.0):
+This project is licensed under the **[PolyForm Noncommercial License 1.0.0](LICENSE):**
 
-- **Attribution (BY)** — you must credit the original author and source (OneNotes / tourisain).
-- **NonCommercial (NC)** — you may use, modify and share the code only for noncommercial purposes. Any commercial use requires prior written permission from the author: tourisain@163.com.
-- **ShareAlike (SA)** — if you remix, transform or build upon the material, you must distribute your contributions under the same license.
-
+- **Permitted** — study, use, modify and redistribute the software and derivative works for any noncommercial purpose (redistributions must keep a copy of these terms and the notices).
+- **Not permitted** — any commercial use; commercial use requires prior written permission from the author: tourisain@163.com.
 
 See [LICENSE](LICENSE) for the full legal text.
 
