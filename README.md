@@ -8,7 +8,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Android-green.svg)](https://www.android.com)
 [![Language](https://img.shields.io/badge/Language-Kotlin-orange.svg)](https://kotlinlang.org)
 [![UI](https://img.shields.io/badge/UI-Jetpack%20Compose-blue.svg)](https://developer.android.com/jetpack/compose)
-[![License](https://img.shields.io/badge/License-Proprietary-lightgrey.svg)](#license)
+[![License](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-blue.svg)](LICENSE)
 
 </div>
 
@@ -227,9 +227,9 @@ For detailed version history, please see [tools/CHANGELOG.md](tools/CHANGELOG.md
 
 ## 开源说明 / License
 
-本项目为专有软件，源代码公开供参考学习，但不允许未经授权的商业使用。
+本项目采用 [PolyForm Noncommercial License 1.0.0](LICENSE) 授权：你可以自由地学习、使用、修改源代码并二次发布（包括衍生作品），但**仅限非商业用途**。任何商业用途（包括销售、商业产品集成、商业服务等）必须事先获得作者的书面授权：tourisain@163.com。
 
-This project is proprietary software. Source code is publicly available for reference and learning, but unauthorized commercial use is not permitted.
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE): you are free to study, use, modify and redistribute the source code and derivative works for **noncommercial purposes only**. Any commercial use requires prior written permission from the author: tourisain@163.com.
 
 ---
 
